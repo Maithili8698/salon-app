@@ -267,7 +267,7 @@ export default function App() {
       </>
 
       <footer className="max-w-6xl mx-auto px-4 py-10 text-center text-xs text-gray-500">
-        Built with ❤️ for Krushna • Fully responsive • Plug in any REST API
+        Built by Maithili • Fully responsive • Plug in any REST API
       </footer>
     </div>
   );
